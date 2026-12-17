@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RecipeDef>
+    <defName>CWE_RecycleScrapToSteel</defName>
+    <label>recycle scrap metal into steel</label>
+    <description>Cut, straighten and treat scrap metal to recover usable steel.</description>
+    <jobString>Recycling scrap metal into steel.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CWE_ScrapMetal</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CWE_ScrapMetal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Steel>12</Steel>
+    </products>
+    <recipeUsers>
+      <li>CWE_SalvagerBench</li>
+      <li>ElectricSmelter</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>CWE_BreakdownWeaponToScrap</defName>
+    <label>break down weapon into scrap metal</label>
+    <description>Cut apart a useless weapon into scrap metal and a few usable parts.</description>
+    <jobString>Breaking down weapon into scrap.</jobString>
+    <workAmount>800</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+    </fixedIngredientFilter>
+    <products>
+      <CWE_ScrapMetal>8</CWE_ScrapMetal>
+    </products>
+    <recipeUsers>
+      <li>CWE_SalvagerBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>CWE_MakeBottleCaps</defName>
+    <label>stamp bottle caps</label>
+    <description>Press sheet metal into wasteland currency. Nobody respects the exchange rate, but everybody takes caps.</description>
+    <jobString>Stamping bottle caps.</jobString>
+    <workAmount>500</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <effectWorking>Smith</effectWorking>
+    <soundWorking>Recipe_Smith</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>CWE_ScrapMetal</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>CWE_ScrapMetal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CWE_BottleCap>10</CWE_BottleCap>
+    </products>
+    <recipeUsers>
+      <li>CWE_SalvagerBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>CWE_MakeScrapFromSteel</defName>
+    <label>make scrap metal from steel</label>
+    <description>Cut steel sheets into rough scrap plate - useful mostly as a commodity for trading caps and weapons with wasteland traders.</description>
+    <jobString>Cutting steel into scrap plate.</jobString>
+    <workAmount>400</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <CWE_ScrapMetal>12</CWE_ScrapMetal>
+    </products>
+    <recipeUsers>
+      <li>CWE_SalvagerBench</li>
+    </recipeUsers>
+  </RecipeDef>
+
+</Defs>

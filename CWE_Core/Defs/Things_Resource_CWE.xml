@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef Name="CWEResourceBase" ParentName="ResourceBase" Abstract="True">
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <DeteriorationRate>1.0</DeteriorationRate>
+      <Flammability>0.4</Flammability>
+    </statBases>
+  </ThingDef>
+
+  <ThingDef ParentName="CWEResourceBase">
+    <defName>CWE_ScrapMetal</defName>
+    <label>scrap metal</label>
+    <description>Rusted, pitted sheets and parts of scrap. Careful recycling recovers usable steel, while direct smithing turns scrap into crude pipe weapons - the backbone of any wasteland arsenal.</description>
+    <possessionCount>10</possessionCount>
+    <graphicData>
+      <texPath>Things/Item/Resource/CWE_ScrapMetal</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.85</drawSize>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>100</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <techLevel>Industrial</techLevel>
+    <statBases>
+      <MarketValue>1.1</MarketValue>
+      <Mass>0.5</Mass>
+    </statBases>
+    <thingSetMakerTags>
+      <li>RewardStandardCore</li>
+    </thingSetMakerTags>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <allowedArchonexusCount>10</allowedArchonexusCount>
+  </ThingDef>
+
+  <ThingDef ParentName="CWEResourceBase">
+    <defName>CWE_BottleCap</defName>
+    <label>bottle caps</label>
+    <description>Scavenged metal bottle caps, the trust currency of the wasteland. Traders accept them everywhere - a colony flush with caps never lacks for anything money can buy.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/CWE_BottleCap</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.70</drawSize>
+    </graphicData>
+    <soundInteract>Standard_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>300</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <techLevel>Industrial</techLevel>
+    <statBases>
+      <MarketValue>2.5</MarketValue>
+      <Mass>0.01</Mass>
+      <DeteriorationRate>0.2</DeteriorationRate>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <thingSetMakerTags>
+      <li>RewardStandardCore</li>
+    </thingSetMakerTags>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <allowedArchonexusCount>20</allowedArchonexusCount>
+  </ThingDef>
+
+</Defs>

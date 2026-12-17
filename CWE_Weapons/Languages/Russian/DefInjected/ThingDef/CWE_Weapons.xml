@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <CWE_Gun_PipeGun.label>трубчатый пистолет</CWE_Gun_PipeGun.label>
+  <CWE_Gun_PipeGun.description>Однозарядный пистолет, сваренный из трубы и металлолома. Все в пустоши с чего-то начинают — обычно с такого.</CWE_Gun_PipeGun.description>
+
+  <CWE_Gun_PipeRevolver.label>трубчатый револьвер</CWE_Gun_PipeRevolver.label>
+  <CWE_Gun_PipeRevolver.description>Грубый револьвер с барабаном, рассверленным вручную. Мощнее трубчатого пистолета, но метит хуже — ствол никогда не бывает совсем прямым.</CWE_Gun_PipeRevolver.description>
+
+  <CWE_Gun_PipeRifle.label>трубчатая винтовка</CWE_Gun_PipeRifle.label>
+  <CWE_Gun_PipeRifle.description>Винтовка с длинным стволом и самодельным кронштейном прицела. Дальность компенсирует грубую сборку — пустошенские снайперы клянутся ею.</CWE_Gun_PipeRifle.description>
+
+  <CWE_Bullet_Small.label>пуля трубчатого пистолета</CWE_Bullet_Small.label>
+  <CWE_Bullet_Revolver.label>пуля трубчатого револьвера</CWE_Bullet_Revolver.label>
+
+  <CWE_Gun_CommonwealthPistol.label>пистолет «Содружество»</CWE_Gun_CommonwealthPistol.label>
+  <CWE_Gun_CommonwealthPistol.description>Довоенный армейский пистолет под тяжёлые патроны 10 мм. Надёжный, точный для пистолета и любимое оружие пустоши.</CWE_Gun_CommonwealthPistol.description>
+
+  <CWE_Gun_CommonwealthSMG.label>пистолет-пулемёт «Содружество»</CWE_Gun_CommonwealthSMG.label>
+  <CWE_Gun_CommonwealthSMG.description>Довоенный пистолет-пулемёт под патрон 10 мм. Слабый по одному выстрелу, но поливает свинцом — классика ближнего боя пустоши.</CWE_Gun_CommonwealthSMG.description>
+
+  <CWE_Bullet_10mm.label>патрон 10 мм</CWE_Bullet_10mm.label>
+
+  <CWE_Gun_LaserPistol.label>лазерный пистолет</CWE_Gun_LaserPistol.label>
+  <CWE_Gun_LaserPistol.description>Довоенное энергетическое оружие, найденное в руинах и восстановленное сборщиками. Выпускает интенсивные импульсы света — патроны не нужны, но ствол греется с каждым выстрелом.</CWE_Gun_LaserPistol.description>
+
+  <CWE_Gun_LaserRifle.label>лазерная винтовка</CWE_Gun_LaserRifle.label>
+  <CWE_Gun_LaserRifle.description>Довоенная армейская лазерная винтовка, терпеливо восстановленная из запасов. Её сфокусированный луч пробивает броню куда лучше любого промышленного огнестрела — желанное оружие ветеранов пустоши.</CWE_Gun_LaserRifle.description>
+
+  <CWE_Bullet_LaserPistol.label>лазерный импульс</CWE_Bullet_LaserPistol.label>
+  <CWE_Bullet_LaserRifle.label>лазерный луч</CWE_Bullet_LaserRifle.label>
+
+  <CWE_LaserBurn.label>лазерный ожог</CWE_LaserBurn.label>
+
+</LanguageData>

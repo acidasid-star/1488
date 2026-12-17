@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <CWE_ScrapMetal.label>лом металла</CWE_ScrapMetal.label>
+  <CWE_ScrapMetal.description>Ржавые, источенные временем листы и детали металлолома. Аккуратная переработка даёт пригодную сталь, а кустарная ковка превращает лом в грубое трубчатое оружие — основу арсенала любого пустоши.</CWE_ScrapMetal.description>
+
+  <CWE_BottleCap.label>крышки от бутылок</CWE_BottleCap.label>
+  <CWE_BottleCap.description>Собранные металлические крышки — проверенная валюта пустоши. Торговцы принимают их повсюду: колония с запасом крышек никогда не останется без того, что можно купить за деньги.</CWE_BottleCap.description>
+
+  <CWE_SalvagerBench.label>верстак сборщика</CWE_SalvagerBench.label>
+  <CWE_SalvagerBench.description>Прочный верстак из сваренной металлоломной стали, оснащённый резаками, ломиками и магнитным подъёмником. Сборщики перерабатывают на нём лом и обломки в сырьё, а также собирают грубое трубчатое оружие.</CWE_SalvagerBench.description>
+
+</LanguageData>

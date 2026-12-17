@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>CWE_SalvageEnergyWeapons</defName>
+    <label>salvage energy weapons</label>
+    <description>Recover, strip and recondition pre-war energy weapons from ruins and wrecks. Their capacitor and optics technology is far beyond simple gunsmithing.</description>
+    <baseCost>1400</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>CWE_SalvageCrafting</li>
+      <li>MicroelectronicsBasics</li>
+    </prerequisites>
+    <researchViewX>13.0</researchViewX>
+    <researchViewY>2.0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->energy weapons</li>
+        <li>subject_story->taught a workshop to bend light into a killing beam</li>
+        <li>subject_story->found a crate of dead laser rifles and brought every one back to life</li>
+        <li>subject_gerund->restoring energy weapons</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+</Defs>

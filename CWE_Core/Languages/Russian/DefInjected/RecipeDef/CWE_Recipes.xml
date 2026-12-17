@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <CWE_RecycleScrapToSteel.label>переработать лом в сталь</CWE_RecycleScrapToSteel.label>
+  <CWE_RecycleScrapToSteel.description>Резать, выравнивать и обрабатывать металлолом, чтобы получить пригодную сталь.</CWE_RecycleScrapToSteel.description>
+  <CWE_RecycleScrapToSteel.jobString>Перерабатывает лом в сталь.</CWE_RecycleScrapToSteel.jobString>
+
+  <CWE_BreakdownWeaponToScrap.label>разобрать оружие на лом</CWE_BreakdownWeaponToScrap.label>
+  <CWE_BreakdownWeaponToScrap.description>Разрезать ненужное оружие на металлолом и несколько пригодных деталей.</CWE_BreakdownWeaponToScrap.description>
+  <CWE_BreakdownWeaponToScrap.jobString>Разбирает оружие на лом.</CWE_BreakdownWeaponToScrap.jobString>
+
+  <CWE_MakeBottleCaps.label>отштамповать крышки</CWE_MakeBottleCaps.label>
+  <CWE_MakeBottleCaps.description>Штамповать крышки из листового металла. Курс никто не уважает, но крышки берут все.</CWE_MakeBottleCaps.description>
+  <CWE_MakeBottleCaps.jobString>Штампует крышки.</CWE_MakeBottleCaps.jobString>
+
+  <CWE_MakeScrapFromSteel.label>сделать лом из стали</CWE_MakeScrapFromSteel.label>
+  <CWE_MakeScrapFromSteel.description>Резать стальные листы на грубые обломки — в основном как товар для торговли с торговцами пустоши.</CWE_MakeScrapFromSteel.description>
+  <CWE_MakeScrapFromSteel.jobString>Режет сталь на обломки.</CWE_MakeScrapFromSteel.jobString>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Commonwealth Expanded - Core</name>
+  <packageId>CWE.Core</packageId>
+  <author>CWE Team</author>
+  <version>0.1.0</version>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>
+    Common resources and recycling systems for the Commonwealth Expanded series.
+
+    Adds salvage and scrap recycling: scrap metal from broken weapons and wrecks,
+    salvager workbench for recycling and crafting salvage-based materials.
+
+    Part of the Commonwealth Expanded series - fan-made, Fallout-inspired content
+    with original analog names. Requires no DLC.
+
+    Series:
+    - Commonwealth Expanded - Core
+    - Commonwealth Expanded - Weapons (requires Core)
+  </description>
+</ModMetaData>

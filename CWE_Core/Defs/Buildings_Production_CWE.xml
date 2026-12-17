@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>CWE_SalvageCrafting</defName>
+    <label>salvage crafting</label>
+    <description>Build the salvager's workbench and learn to pull usable steel out of the wasteland's scrap and wrecks.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>Gunsmithing</li>
+    </prerequisites>
+    <researchViewX>11.0</researchViewX>
+    <researchViewY>2.0</researchViewY>
+    <generalRules>
+      <rulesStrings>
+        <li>subject->salvage</li>
+        <li>subject_story->survived by tearing apart dead machines for parts</li>
+        <li>subject_story->turned a battlefield into a workshop, one hull at a time</li>
+        <li>subject_gerund->salvaging scrap</li>
+      </rulesStrings>
+    </generalRules>
+  </ResearchProjectDef>
+
+  <ThingDef ParentName="BenchBase">
+    <defName>CWE_SalvagerBench</defName>
+    <label>salvager's workbench</label>
+    <description>A sturdy bench of welded scrap plate, stocked with cutters, pry bars and a magnet crane. Salvagers use it to recycle scrap and wrecks into raw material, and to assemble crude pipe weapons.</description>
+    <graphicData>
+      <texPath>Things/Building/Production/CWE_SalvagerBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.2,1.5)</drawSize>
+      <damageData>
+        <rect>(0.05,0.25,2.9,1.0)</rect>
+        <cornerTL>Damage_Rough</cornerTL>
+        <cornerTR>Damage_Rough</cornerTR>
+      </damageData>
+    </graphicData>
+    <costList>
+      <Steel>150</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>CWE_SalvageCrafting</li>
+    </researchPrerequisites>
+    <techLevel>Industrial</techLevel>
+    <building>
+      <isWorkTable>true</isWorkTable>
+    </building>
+    <statBases>
+      <WorkToBuild>1800</WorkToBuild>
+      <MaxHitPoints>180</MaxHitPoints>
+      <Flammability>0.5</Flammability>
+      <Beauty>-2</Beauty>
+      <Cleanliness>-1</Cleanliness>
+    </statBases>
+    <size>(3,1)</size>
+    <passability>PassThroughOnly</passability>
+    <pathCost>70</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableStatics>
+          <li>ToolCabinet</li>
+        </linkableStatics>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>100</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+    </comps>
+    <staticSunShadowHeight>0.5</staticSunShadowHeight>
+    <designationCategory>Production</designationCategory>
+    <minifiedDef>MinifiedThing</minifiedDef>
+  </ThingDef>
+
+</Defs>

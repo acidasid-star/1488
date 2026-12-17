@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Commonwealth Expanded - Weapons</name>
+  <packageId>CWE.Weapons</packageId>
+  <author>CWE Team</author>
+  <version>0.1.0</version>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>CWE.Core</packageId>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>CWE.Core</li>
+  </loadAfter>
+  <description>Fallout-inspired weapons for the Commonwealth Expanded series.
+
+Pipe weapons: pipe gun, pipe revolver, pipe rifle - craftable from scrap metal at a machining table without research. 10mm analog: Commonwealth pistol and Commonwealth SMG. Laser weapons: laser pistol and laser rifle unlocked by salvage energy weapons research.
+
+Part of the Commonwealth Expanded series - fan-made, Fallout-inspired content with original analog names. Requires CWE Core.</description>
+</ModMetaData>
