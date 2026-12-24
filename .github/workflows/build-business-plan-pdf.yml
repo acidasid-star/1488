@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/build_business_plan_pdf.py"
+      - ".github/workflows/build-business-plan-pdf.yml"
       - "Business_Plan_3D_Printing/Бизнес-план_3D-печать_2026-12.md"
   workflow_dispatch:
 
